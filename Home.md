@@ -74,3 +74,8 @@ _Call test with various parameters_<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`string password= testArgs["pass"];`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`}`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;`}`<br>
+
+### TestData
+Provides a general mixed-type data repository for storing dynamic (memory based) test data.  Other TeamControlium tools - such as Controlium - use TestData for accessing test configuration based data such as Browser/Device information etc.
+
+WIP - Not yet finished, work in progress
